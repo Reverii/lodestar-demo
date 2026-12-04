@@ -11,3 +11,8 @@ Built from the main LODESTAR repository with:
 ```bash
 python3 .lodestar_build.py dashboard --autodemo --out index.html
 ```
+
+## Link for people to try it
+
+The site is published by `.github/workflows/pages.yml` on every push to `main`:
+https://reverii.github.io/lodestar-demo/
